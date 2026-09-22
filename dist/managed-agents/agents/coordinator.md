@@ -28,6 +28,11 @@ tools:
         enabled: true
         permission_policy:
           type: auto
+skills:
+  - ../../.claude/skills/codebase-discovery
+  - ../../.claude/skills/adversarial-validation
+  - ../../.claude/skills/performance-proof
+  - ../../.claude/skills/release-readiness
 multiagent:
   type: coordinator
   agents:

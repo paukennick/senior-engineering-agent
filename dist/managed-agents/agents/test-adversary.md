@@ -28,6 +28,8 @@ tools:
         enabled: true
         permission_policy:
           type: auto
+skills:
+  - ../../.claude/skills/adversarial-validation
 metadata:
   package: senior-engineering-agent
   edition: anthropic-managed-agents

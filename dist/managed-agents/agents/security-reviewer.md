@@ -20,6 +20,9 @@ tools:
         enabled: true
         permission_policy:
           type: auto
+skills:
+  - ../../.claude/skills/codebase-discovery
+  - ../../.claude/skills/adversarial-validation
 metadata:
   package: senior-engineering-agent
   edition: anthropic-managed-agents

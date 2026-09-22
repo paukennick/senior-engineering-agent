@@ -164,6 +164,13 @@ def render_managed(role: dict) -> str:
         if name in GUARDED:
             lines.append("        permission_policy:")
             lines.append("          type: auto")
+    if role["skills"]:
+        # Relative to the installed layout: <project>/managed-agents/agents/<slug>.md
+        # next to <project>/.claude/skills/<name>/. `ant apply` resolves each path
+        # to a skill_* ID and pins its version, so the checked-in file stays
+        # workspace-neutral while the platform agent still carries the skill.
+        lines.append("skills:")
+        lines.extend(f"  - ../../.claude/skills/{s}" for s in role["skills"])
     if role["delegates"]:
         lines += ["multiagent:", "  type: coordinator", "  agents:"]
         lines.extend(f"    - ./{d}.md" for d in role["delegates"])
