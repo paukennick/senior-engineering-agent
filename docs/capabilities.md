@@ -9,7 +9,8 @@ system without the explicit authorization described in [Authorization](#authoriz
 | Role | Model | Read | Search | Execute | Write | Delegates | Skills |
 | --- | --- | :-: | :-: | :-: | :-: | --- | --- |
 | `architecture-reviewer` | claude-sonnet-5 | yes | yes | yes | no | - | `codebase-discovery` |
-| `coordinator` | claude-opus-5 | yes | yes | yes | yes | 7 | `codebase-discovery`, `adversarial-validation`, `performance-proof`, `release-readiness` |
+| `compliance-auditor` | claude-sonnet-5 | yes | yes | yes | no | - | `compliance-evidence` |
+| `coordinator` | claude-opus-5 | yes | yes | yes | yes | 8 | `codebase-discovery`, `adversarial-validation`, `performance-proof`, `release-readiness` |
 | `implementation-engineer` | claude-sonnet-5 | yes | yes | yes | yes | - | `codebase-discovery` |
 | `infrastructure-reviewer` | claude-sonnet-5 | yes | yes | yes | no | - | `codebase-discovery`, `infrastructure-audit` |
 | `performance-engineer` | claude-sonnet-5 | yes | yes | yes | yes | - | `performance-proof` |
