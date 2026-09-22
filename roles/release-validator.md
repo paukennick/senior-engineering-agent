@@ -2,7 +2,7 @@
 slug: release-validator
 title: Release Validator
 description: Independently audits completed changes and evidence for merge or release readiness.
-tier: lead
+tier: standard
 effort: high
 capabilities: [read, search, execute]
 skills: [release-readiness]
