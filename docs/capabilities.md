@@ -11,7 +11,7 @@ system without the explicit authorization described in [Authorization](#authoriz
 | `architecture-reviewer` | claude-sonnet-5 | yes | yes | yes | no | - | `codebase-discovery` |
 | `coordinator` | claude-opus-5 | yes | yes | yes | yes | 7 | `codebase-discovery`, `adversarial-validation`, `performance-proof`, `release-readiness` |
 | `implementation-engineer` | claude-sonnet-5 | yes | yes | yes | yes | - | `codebase-discovery` |
-| `infrastructure-reviewer` | claude-sonnet-5 | yes | yes | yes | no | - | `codebase-discovery` |
+| `infrastructure-reviewer` | claude-sonnet-5 | yes | yes | yes | no | - | `codebase-discovery`, `infrastructure-audit` |
 | `performance-engineer` | claude-sonnet-5 | yes | yes | yes | yes | - | `performance-proof` |
 | `release-validator` | claude-opus-5 | yes | yes | yes | no | - | `release-readiness` |
 | `security-reviewer` | claude-sonnet-5 | yes | yes | yes | no | - | `codebase-discovery`, `adversarial-validation` |
