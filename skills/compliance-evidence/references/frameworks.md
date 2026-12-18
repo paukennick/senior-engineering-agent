@@ -9,12 +9,17 @@ What Arbiter can and cannot check today. Verify against [Arbiter's own complianc
 - `nist-800-218-ssdf` -- NIST SSDF (SP 800-218)
 - `fedramp-moderate-r5` -- FedRAMP Moderate Rev. 5
 - `cmmc-l2` -- CMMC Level 2
+- `pci-dss-v4` -- PCI DSS v4.0
+- `hipaa-security-rule` -- HIPAA Security Rule
+- `soc2-tsc-2017` -- SOC 2 Trust Services Criteria (2017)
+- `cis-controls-v8` -- CIS Controls v8
+- `cwe-top25-2024` -- CWE Top 25 (2024)
 
 Run `arbiter controls <report> --framework <pack-name>` for each of these that is in scope. Each pack is independent -- controls map straight to checks, never routed through another framework as a hub -- so do not cross-reference a finding from one pack as if it satisfied a differently-worded control in another without checking that pack's own mapping.
 
 ## Not shipped
 
-- **PCI-DSS, HIPAA, SOC 2, CIS** -- the interfaces exist in Arbiter's pack format, but no pack has been written. Treat these the same as STIG below: say plainly that Arbiter cannot check them, do not approximate.
+- Run `arbiter controls --help` or list `src/arbiter/packs/controls/` in Arbiter for the current set; any framework with no pack there is treated the same as STIG below: say plainly that Arbiter cannot check it, do not approximate.
 
 ## STIG -- explicitly out of scope, confirmed by Arbiter's own data
 
